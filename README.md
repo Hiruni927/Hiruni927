@@ -15,8 +15,8 @@ I am focused on developing practical skills in software development while explor
 
 ## Interests
 - Data Analyst Path  
-- UI/UX Design  
-- Artificial Intelligence  
+- Business Analyst
+- AI & Machine Learning 
 - Software Development  
 
 ---
